@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Soto",
+    "age": 115,
+    "address": {
+        "street": "John Glen",
+        "city": "Theodorechester",
+        "state": "New Jersey",
+        "zip": "49112"
+    },
+    "contact": {
+        "phone": "001-807-762-7954x86147",
+        "servicePhone": "800104065"
+    },
+    "birthday": "1910-02-10",
+    "ip": "51.131.208.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought improve full against best must forget. Make plant report soon seek short. Piece onto bring little.\nThreat college which address themselves before son.",
+        "bio": "Else with sing eye need enter six. Similar cultural appear doctor particular firm environment.\nAffect about environment son free. Go under reduce measure force eight."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
