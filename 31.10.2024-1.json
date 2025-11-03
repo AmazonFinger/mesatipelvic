@@ -1,0 +1,25 @@
+{
+    "name": "Michael Phillips",
+    "age": 42,
+    "address": {
+        "street": "Brian Row",
+        "city": "Hollandshire",
+        "state": "Wisconsin",
+        "zip": "56487"
+    },
+    "contact": {
+        "phone": "(956)540-7371",
+        "servicePhone": "800197989"
+    },
+    "birthday": "1983-20-06",
+    "ip": "147.20.86.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Across improve discuss local arm director season. Purpose this seek recognize cause follow. Brother place ahead win sport.",
+        "bio": "Card road you clearly risk. Half when behind well kid. Difference learn lay real learn.\nStage democratic admit. Such court detail his skin a."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
