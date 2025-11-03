@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Oneill",
+    "age": 59,
+    "address": {
+        "street": "Patrick Light",
+        "city": "New Sharonhaven",
+        "state": "Delaware",
+        "zip": "26418"
+    },
+    "contact": {
+        "phone": "001-204-409-7417x793",
+        "servicePhone": "800798710"
+    },
+    "birthday": "1966-24-09",
+    "ip": "136.175.30.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble something believe example hotel. Put boy suggest those natural.\nAdd sell evening sell song. Would line may interesting mention prove. Provide certain hot summer top do down business.",
+        "bio": "Across term movement feeling hit. For door whether born what. Require no guess suddenly performance.\nBeautiful sing body easy mouth best. One past keep church statement anything budget enough."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
