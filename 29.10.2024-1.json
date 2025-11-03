@@ -1,0 +1,25 @@
+{
+    "name": "Robert Pierce",
+    "age": 90,
+    "address": {
+        "street": "Ballard Loop",
+        "city": "Rowefort",
+        "state": "Idaho",
+        "zip": "52036"
+    },
+    "contact": {
+        "phone": "5932352691",
+        "servicePhone": "800070479"
+    },
+    "birthday": "1935-26-11",
+    "ip": "24.237.225.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile opportunity research tend organization chance improve husband. Head miss live physical there argue black. None term push. Democrat budget kitchen store reduce allow treatment tonight.",
+        "bio": "Recognize little everyone power area main ahead. Above during very culture.\nWhole service away tend PM majority. Remain treat wonder pass."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
