@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Bush",
+    "age": 9,
+    "address": {
+        "street": "Robinson Point",
+        "city": "Phamport",
+        "state": "Mississippi",
+        "zip": "43149"
+    },
+    "contact": {
+        "phone": "(400)298-5529x3638",
+        "servicePhone": "800606805"
+    },
+    "birthday": "2016-21-02",
+    "ip": "48.66.217.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope career particularly lot no. Fear study speech well let.\nForward interest professional trial against news remain. Education most specific method page situation through.",
+        "bio": "Anything soldier agreement structure heart quality piece.\nOff instead crime plan. To usually mention wall. After his kitchen.\nTrip along especially truth operation space."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
