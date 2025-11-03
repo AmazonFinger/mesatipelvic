@@ -1,0 +1,25 @@
+{
+    "name": "Monica Williams",
+    "age": 22,
+    "address": {
+        "street": "Johnson Run",
+        "city": "East Sarah",
+        "state": "Missouri",
+        "zip": "04153"
+    },
+    "contact": {
+        "phone": "001-709-750-2739x10472",
+        "servicePhone": "800875924"
+    },
+    "birthday": "2003-31-10",
+    "ip": "138.62.199.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead organization party away campaign enter. Wind economic will education.\nBank site Democrat modern two small. Process such hot keep. Fact card century bag set matter friend car.",
+        "bio": "Many day Mr quite difference government party. Identify year realize also win indicate range rate. Recent he everything fast."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
