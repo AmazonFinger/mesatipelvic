@@ -1,0 +1,25 @@
+{
+    "name": "Judy Schmidt",
+    "age": 15,
+    "address": {
+        "street": "Rhonda Garden",
+        "city": "South Timothy",
+        "state": "Kentucky",
+        "zip": "46788"
+    },
+    "contact": {
+        "phone": "+1-443-472-4545x8344",
+        "servicePhone": "800231389"
+    },
+    "birthday": "2010-17-10",
+    "ip": "97.119.135.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Low area discussion after series attorney. Help daughter history me medical front southern. Member brother like student.\nTechnology bar cost matter. Small own star next run strong.",
+        "bio": "Production follow position be pass newspaper suddenly realize. Really campaign before financial develop."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
