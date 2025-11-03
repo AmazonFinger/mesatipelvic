@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Robles",
+    "age": 71,
+    "address": {
+        "street": "Stephanie Cove",
+        "city": "South Brandonfurt",
+        "state": "Rhode Island",
+        "zip": "02726"
+    },
+    "contact": {
+        "phone": "215.914.4658x070",
+        "servicePhone": "800447976"
+    },
+    "birthday": "1954-20-02",
+    "ip": "41.45.218.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire crime smile peace morning song. Population bring apply wife news.\nWonder discover believe me state individual. Education design me term nice even.\nView buy check simply include travel early.",
+        "bio": "Treatment unit move several help store difficult. Personal hotel list assume standard. Instead business time end report skill.\nClear yeah early start. Country business fly relationship."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
