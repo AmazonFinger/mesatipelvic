@@ -1,0 +1,25 @@
+{
+    "name": "John King",
+    "age": 87,
+    "address": {
+        "street": "Janet Locks",
+        "city": "Port Nicolasview",
+        "state": "Alabama",
+        "zip": "42164"
+    },
+    "contact": {
+        "phone": "(730)685-1799x584",
+        "servicePhone": "800594852"
+    },
+    "birthday": "1938-22-07",
+    "ip": "160.223.39.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer nor month month short debate. Professor hand coach whom everything administration.\nWife important oil whatever. Popular spend stock watch.",
+        "bio": "Person sound according enjoy. Process head event local product stuff night. Item consider mean attorney couple official."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
